@@ -1,6 +1,6 @@
 # 🧘 ZenFocus
 
-> Complete Tasks. Earn XP. Stay Focused.
+> Complete Tasks. Earn XP. Stay Focused. 
 
 ZenFocus is a gamified productivity platform designed to help users stay focused, manage tasks efficiently, and build productive habits through an engaging XP-based reward system.
 
@@ -20,8 +20,8 @@ Users can create tasks, track their progress, complete activities, and earn XP p
 
 ### ✅ Task Management
 - Create, edit, and delete tasks
-- Mark tasks as completed
 - Organize daily goals efficiently
+- Mark tasks as completed
 - Simple and intuitive interface
 
 ### 🎮 Gamified Productivity
