@@ -32,8 +32,9 @@ Users can create tasks, track their progress, complete activities, and earn XP p
 
 ### 📊 Progress Tracking
 - Monitor completed tasks
-- View productivity growth
 - Track earned XP
+- View productivity growth
+
 
 ### 🎨 Modern User Experience
 - Responsive design
