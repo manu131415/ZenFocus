@@ -1,4 +1,4 @@
-# 🧘 ZenFocus
+# 🧘 ZenFocus - Productivity Webpage
 
 > Complete Tasks. Earn XP. Stay Focused. 
 
